@@ -30,7 +30,5 @@ sudo apt install python3-venv mpv
 Copy and paste this command into your terminal to clone the repository and run the setup script:
 
 ```bash
-cd ~
-git clone https://github.com/sodium-23/veilplay.git
-cd ~/veilplay && cd ~/veilplay && chmod +x setup.sh && ./setup.sh && source ~/.bashrc
+cd ~ && git clone https://github.com/sodium-23/veilplay.git && cd ~/veilplay && chmod +x setup.sh && ./setup.sh
 ```
