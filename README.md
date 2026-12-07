@@ -23,3 +23,13 @@ A fast, mouse-friendly terminal UI (TUI) for browsing local video folders and la
 On Debian/Ubuntu/Linux Mint:
 ```bash
 sudo apt install python3-venv mpv
+
+## Quick Install (Ubuntu / Linux Mint / Debian)
+
+Copy and paste this entire block into your terminal and press **Enter**:
+
+```bash
+sudo apt update && sudo apt install -y git python3-venv mpv && \
+git clone [https://github.com/sodium-23/veilplay.git](https://github.com/sodium-23/veilplay.git) ~/veilplay && \
+cd ~/veilplay && chmod +x setup.sh && ./setup.sh && \
+source ~/.bashrc
